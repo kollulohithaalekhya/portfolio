@@ -11,6 +11,7 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Cursor from './components/Cursor';
 import Loader from './components/Loader';
+import { SpeedInsights } from "@vercel/speed-insights/react"
 
 function App() {
   const [loaded, setLoaded] = useState(false);
@@ -36,6 +37,7 @@ function App() {
           <Contact />
         </main>
         <Footer />
+        <SpeedInsights/>
       </div>
     </>
   );
