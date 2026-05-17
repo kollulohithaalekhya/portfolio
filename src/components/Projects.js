@@ -9,7 +9,7 @@ const projects = [
     description:
       'An interactive web application showcasing popular tourist destinations across India. Built with a responsive and visually appealing interface, featuring stunning imagery and detailed information about each destination.',
     tags: ['HTML', 'CSS', 'JavaScript', 'Responsive'],
-    github: 'https://github.com/kollulohithaalekhya',
+    github: 'https://github.com/lohithaalekhyakollu/indivista',
     gradient: 'linear-gradient(135deg, #7c6aff 0%, #a855f7 100%)',
     icon: '🗺️',
     highlights: ['Responsive UI', 'Interactive Maps', 'Multi-destination'],
@@ -21,7 +21,7 @@ const projects = [
     description:
       'A coding platform offering courses, quizzes, and gamified learning experiences. Implemented login functionality using browser local storage, and developed coding-themed games for the Funzone to boost user engagement.',
     tags: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'LocalStorage'],
-    github: 'https://github.com/kollulohithaalekhya',
+    github: 'https://github.com/lohithaalekhyakollu/CodeDelight',
     gradient: 'linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)',
     icon: '🎮',
     highlights: ['Gamification', 'Quiz Engine', 'User Auth'],
@@ -45,7 +45,7 @@ const projects = [
     description:
       'This very portfolio — built with React, featuring smooth animations, particle effects, custom cursor, responsive design, and a clean modern aesthetic. Deployed on Vercel.',
     tags: ['React', 'CSS3', 'Animations', 'Vercel'],
-    github: 'https://github.com/kollulohithaalekhya',
+    github: 'https://github.com/kollulohithaalekhya/portfolio',
     gradient: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
     icon: '✨',
     highlights: ['React', 'Animations', 'Deployed'],
